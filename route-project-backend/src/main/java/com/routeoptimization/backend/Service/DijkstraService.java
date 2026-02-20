@@ -13,13 +13,8 @@ import java.util.List;
 @Service
 public class DijkstraService {
 
-    private final SortingService sortingService;
-    private final SearchingService searchingService;
 
-    public DijkstraService(SortingService sortingService, SearchingService searchingService) {
-        this.sortingService = sortingService;
-        this.searchingService = searchingService;
-    }
+    public DijkstraService(){}
 
     public LinkedListManual<Integer> dijkstra(List<RouteEdge> edges, int start, int end) {
         int maxNode = 0;

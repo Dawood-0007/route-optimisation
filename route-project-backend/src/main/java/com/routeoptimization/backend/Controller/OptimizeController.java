@@ -1,6 +1,5 @@
 package com.routeoptimization.backend.Controller;
 
-import com.routeoptimization.backend.Models.RouteEdge;
 import com.routeoptimization.backend.Requests.OptimizeRequest;
 import com.routeoptimization.backend.Service.DijkstraService;
 import org.springframework.web.bind.annotation.*;
